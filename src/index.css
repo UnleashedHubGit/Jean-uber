@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-accent: #3b82f6; /* Vibrant Blue */
+  --color-accent-hover: #2563eb;
+  --color-dark: #0a0a0a;
+  --color-charcoal: #171717;
+}
+
+@layer base {
+  body {
+    @apply bg-dark text-white font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight font-bold;
+  }
+}
+
+.glass {
+  @apply bg-white/5 border border-white/10 backdrop-blur-sm rounded-2xl;
+}
+
+.btn-primary {
+  @apply bg-accent text-white px-8 py-4 font-bold rounded-lg transition-all hover:bg-accent-hover active:scale-[0.98] flex items-center justify-center gap-2 shadow-lg shadow-accent/20;
+}
+
+.btn-secondary {
+  @apply bg-white/10 text-white px-8 py-4 font-bold rounded-lg transition-all hover:bg-white/20 flex items-center justify-center gap-2 backdrop-blur-sm;
+}
+
+.card-dark {
+  @apply bg-charcoal border border-white/5 rounded-2xl p-8 transition-all hover:border-white/10;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-b from-white to-white/70;
+}
+
+.timeline-line {
+  @apply absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-accent/50 via-accent to-accent/50;
+}
+
+.timeline-dot {
+  @apply w-10 h-10 rounded-full bg-dark border-2 border-accent flex items-center justify-center text-white font-bold z-10;
+}
+
+.module-card {
+  @apply bg-charcoal border border-white/5 rounded-xl p-6 flex items-center justify-between hover:bg-white/5 transition-all;
+}
+
+.badge-included {
+  @apply bg-white text-black px-4 py-1 rounded-full text-xs font-black uppercase tracking-widest;
+}
+
